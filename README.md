@@ -21,4 +21,5 @@ iOS
 - Ahorrar. Una peerspectiva diferente y algo que nos podría retroalimentar desde otra perspectiva.
 
 ## Captura de la app
+
 ![DolarApp](./evidencias/cap1.jpeg)
